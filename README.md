@@ -22,6 +22,7 @@ Databases: SQL, ERD Design, Normalization (1NF–3NF)
 Tools: Git, GitHub, Android Studio, IntelliJ, VS Code
 
 📌 Featured Projects
+
 🌱 ConsoliCalm — Gamified productivity & wellness app with real-time tracking and cloud data
 
 🎬 Movie Mania — Movie discovery app using external APIs and persistent storage
