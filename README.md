@@ -23,7 +23,9 @@ Tools: Git, GitHub, Android Studio, IntelliJ, VS Code
 
 📌 Featured Projects
 🌱 ConsoliCalm — Gamified productivity & wellness app with real-time tracking and cloud data
+
 🎬 Movie Mania — Movie discovery app using external APIs and persistent storage
+
 ✈️ FlightBase — Airline database system with ER modeling and SQL schema design
 
 📫 How to Reach Me
